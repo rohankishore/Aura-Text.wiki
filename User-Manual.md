@@ -29,7 +29,6 @@ Tools menu contains some highly useful stuffs. Right now, Aura Notes has 3 kinds
 3. Mail Tools  -- Automatically inserts mail format, footer, and to & from
 
 
-
 ## WINDOW
 
 Window menu contains the menu options to minimize, maximize the windows. It also contains some useful options such
@@ -46,9 +45,9 @@ View menu contains the option to Zoom In or Zoom Out. It also contains a " Codin
 Accessibility menu contains one menu, to control the color behaviour of the app. You can set high contrast theme, or even revert the app colors. More options are coming soon
 
 
-
-
 ## APP UI 
+
+![Command Prompt](https://user-images.githubusercontent.com/109947257/205485086-f7aacc4e-08bd-4acd-810d-eb4e6f5a3eee.png)
 
 
 The small button in left top is to view the app in PIP mode. The search bar in right top is to search for words in the notepad. The found words will be highlighted in RED color.
