@@ -4,4 +4,8 @@ The text field in the bottom right corner is the Command Prompt. It makes file o
 # Commands List
 
 * To Save: `save`
+* To Open: `open`
+* To Save: `save`
+* To Save: `save`
+* To Save: `save`
 * To Save: `save`
