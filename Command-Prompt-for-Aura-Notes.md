@@ -5,7 +5,23 @@ The text field in the bottom right corner is the Command Prompt. It makes file o
 
 * To Save: `save`
 * To Open: `open`
-* To Save: `save`
-* To Save: `save`
-* To Save: `save`
-* To Save: `save`
+* New File: `new`
+* Insert Date: `dateinsert`
+* To Exit: `exit`
+* To Translate Full Note: `ftrans` 
+* Search GitHub: `git <search query>`
+* Search YouTube: `yt <search query>`
+* Search StackOverflow: `stack <search query>`
+
+* Dark Theme: `dtk
+* Light Theme: `ltk`
+* High Contrast Theme: `htk`
+
+* Flip a Coin: `cflip`
+* Roll a dice: `droll`
+
+* Minimize, Maximize, Always On Top: `min` , `max`, `aot`
+
+* Full mail format: `mailff`
+* Mail Footer: `mailfooter`
+* Mail To & From: `mailtf`
