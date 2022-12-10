@@ -1,0 +1,1 @@
+I've been getting so many messages regarding found bugs. For both bug fixes and feature requests, you can use #Issues tab so that i can respond to the query quickly and effectively. It also helps to keep everything tidy and clean. Thanks!
