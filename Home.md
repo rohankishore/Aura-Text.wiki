@@ -24,3 +24,7 @@ and much more..
 
 ## Demo
 ![image](https://user-images.githubusercontent.com/109947257/206762302-e9398178-1e96-4e67-8305-54ecd8cd29bc.png)
+
+## Update Schedules
+
+Aura Notes will get updated every month or two. It gets better with every update.
