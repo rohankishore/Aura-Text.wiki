@@ -4,7 +4,7 @@ So you made all the changes you need and now you want to convert the app to a .e
 
 - First, open the dir where your.py file is stored and open a terminal/PowerShell in that folder.
 
-- Now type the following command:
+## - Now type the following command:
 `pyinstaller --noconfirm --onedir --windowed --add-data "C:/Users/<your PC name>/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter;customtkinter/" --add-data "C:/Users/<your PC name>/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter/assets/themes/blue.json;." --add-data "C:/Users/<your PC name>/AppData/Local/Programs/Python/Python310/Lib/site-packages/customtkinter/assets/themes/dark-blue.json;." --add-data "C:/Users/<your PC name>/AppData/Local/Programs/Python/Python310/Lib/site-packages/darkdetect;darkdetect/" --hidden-import "darkdetect" --hidden-import "pyperclip" --hidden-import "wikipedia" --hidden-import "pyttsx3"  "<path to the python file>"`
 
 It should look something like this:
