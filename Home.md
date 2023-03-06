@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/109947257/206762199-1fdab7b1-56bb-4687-b11a-653bf9cab6ed.png)
+![at](https://user-images.githubusercontent.com/109947257/223049525-6d70f465-cb8b-4bbd-96b9-088b42d23214.png)
 
 Welcome to the Aura-Text wiki!
 
