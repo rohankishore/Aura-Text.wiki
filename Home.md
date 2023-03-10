@@ -23,8 +23,8 @@ Great Question! Why use Aura Text when there are pre-installed alternatives like
 and much more..
 
 ## Demo
-![image](https://user-images.githubusercontent.com/109947257/206762302-e9398178-1e96-4e67-8305-54ecd8cd29bc.png)
+![image](https://user-images.githubusercontent.com/109947257/224200784-27381c55-1536-41d2-b2e6-2333a8ddf376.png)
 
 ## Update Schedules
 
-Aura Text will get updated every month or two. It gets better with every update.
+Aura Text will get updated every month week or two. It gets better with every update.
