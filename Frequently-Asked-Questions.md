@@ -1,6 +1,6 @@
 # FAQ
 
-### - Does Aura Textrequires an internet conenction to run?
+### - Does Aura Text requires an internet conenction to run?
 
 It actually depends. You can edit files, Read Aloud, Highlight, etc without an internet connection. But you'll have to be online if you want to Wikipedia search etc.
 
