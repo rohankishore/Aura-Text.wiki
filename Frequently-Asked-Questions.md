@@ -1,12 +1,13 @@
 # FAQ
 
-### - Does Aura Notes requires an internet conenction to run?
+### - Does Aura Textrequires an internet conenction to run?
 
-It actually depends. You can edit files, speak, highlight, mail tools etc without an internet connection. But you'll have to be online if you want to Translate, Wikipedia search etc.
+It actually depends. You can edit files, Read Aloud, Highlight, etc without an internet connection. But you'll have to be online if you want to Wikipedia search etc.
 
-### - Does Aura Notes run on macOS and Linux
+### - When will we port Aura Text to systems other than the Windows family?
 
-I'm trying really hard to port Aura Notes to the said OSs. I'll post an update when this happens. Hold tight till then!
+Aura Text is created only for systems from the MS Windows family. Due to lack of human resources, there are no plans to porting Notepad++ to other systems. If necessary, you can try use some Windows API emulator (e.g. Wine under Linux, or Parallels for macOS. You can also use some virtual machines software.
+Keep in mind that the above solutions introduce an additional layer, which may reduce program performance, also not everything may work properly.
 
 ### - How many languages does the Syntax Highlighter supports?
 
