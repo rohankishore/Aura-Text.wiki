@@ -1,3 +1,0 @@
-The *Speak* feature helps to dictate specific words, or sentences, or the entire note. It helps you to check pronunciation of different words. As of now, It's only available in English.
-
-It's pretty same as *Translate*! Select any text. Then right click, hover over 'Speak' menu and click *Speak Selection* button. Now, the selected word or sentence will be spoke out. It's basically the same procedure with 'Speak Full Note' with the only difference being you have to click 'Speak Full Note' button in the menu.
