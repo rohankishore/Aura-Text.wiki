@@ -15,4 +15,6 @@ For example, you can type in `ctheme` to view the current theme applied. (The fu
 - `ctime` : Shows the current time
 - `cdate` : Shows the current date
 - `exitAT` : Exits Aura Text
+- `joke` : Shows a joke about programming
+- `ascii <word>` : Shows an ASCII art of the word following the `ascii` keyword
  
