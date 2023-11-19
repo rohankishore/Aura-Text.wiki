@@ -1,1 +1,1 @@
-Aura Notes. Made with 💝 by @rohankishore
+Aura Text. Made with 💝 by @rohankishore
