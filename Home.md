@@ -1,6 +1,6 @@
 <h1 align="center"> Welcome to Aura Text Wiki </h1>
 
-![image](https://github.com/rohankishore/Aura-Text/assets/109947257/a0ee0f6f-f3e1-497c-b9ca-c4685719a85f)
+<img width="1919" height="1140" alt="image" src="https://github.com/user-attachments/assets/93303644-dd60-4466-b16e-e166aea8d479" />
 
 ## 🤔 What is Aura Text?
 Aura Text is a cross-platform code editor that focuses on extreme stability and simplicity without sacrificing on any features. It offers a modern look, with all the required features while maintaining a user friendly interface. [Try Aura Text Now](https://github.com/rohankishore/Aura-Text/releases)
